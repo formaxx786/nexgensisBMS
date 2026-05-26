@@ -1,0 +1,33 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genre": "Non-Fiction",
+      "year": 1925
+    },
+    {
+      "id": "2",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "genre": "Science Fiction",
+      "year": 1965
+    },
+    {
+      "id": "3",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "Fiction",
+      "year": 1960
+    },
+    {
+      "title": "The Brothers Karamazov",
+      "author": "Fyodor",
+      "genre": "Non-Fiction",
+      "year": "1880",
+      "id": "xUk2hP1lFtI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
