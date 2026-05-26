@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3001/books';
+const API_URL = 'https://6a15607491ff9a63de080663.mockapi.io/Books';
 
 export const fetchBooks = async () => {
   const response = await fetch(API_URL);
